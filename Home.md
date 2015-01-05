@@ -1,0 +1,1 @@
+[Samsung SSD 840 PRO Series @ 256 GB](https://gist.github.com/Am1GO/0716ddad80972a03cf1d)
